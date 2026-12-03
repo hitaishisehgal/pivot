@@ -1,0 +1,55 @@
+{
+  "mode": "full",
+  "row": 0,
+  "explanation": [
+    {
+      "rule": "10.00 < G2 <= 11.00",
+      "weight": 0.3586744836282157
+    },
+    {
+      "rule": "9.00 < G1 <= 11.00",
+      "weight": 0.0479425012077526
+    },
+    {
+      "rule": "age <= 16.00",
+      "weight": 0.04258885601490866
+    },
+    {
+      "rule": "schoolsup_yes > 0.00",
+      "weight": 0.019278445899059582
+    },
+    {
+      "rule": "0.00 < school_GP <= 1.00",
+      "weight": 0.019199301217761994
+    },
+    {
+      "rule": "Mjob_services <= 0.00",
+      "weight": 0.019023862248273456
+    },
+    {
+      "rule": "failures <= 0.00",
+      "weight": 0.017994279519368543
+    },
+    {
+      "rule": "Walc <= 1.00",
+      "weight": 0.017980608819317064
+    },
+    {
+      "rule": "1.00 < studytime <= 2.00",
+      "weight": -0.01766083063282275
+    },
+    {
+      "rule": "paid_yes <= 0.00",
+      "weight": -0.015798711106624567
+    },
+    {
+      "rule": "Fjob_health <= 0.00",
+      "weight": -0.014057056899802618
+    },
+    {
+      "rule": "school_MS <= 0.00",
+      "weight": 0.013153957953343011
+    }
+  ],
+  "caution": "Local perturbation explanation; not causal and may be unstable under correlated inputs."
+}

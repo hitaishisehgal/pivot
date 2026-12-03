@@ -65,7 +65,7 @@ def run(data_path="data/raw/student-por.csv", outdir="artifacts", ablation=False
         print(json.dumps(results,indent=2))
         return results
     # DNN fit uses training-only preprocessing; reserve a deterministic validation slice in development.
-    from src.models.multitask_dnn import build_multitask, fit_multitask, predict
+    from src.models.multitask_dnn import build_multitask, predict
     from sklearn.model_selection import train_test_split
     settings=[("A1",(32,),.2),("A2",(64,32),.2),("A3",(64,32),.35),("A4",(128,64,32),.2)]
     if not ablation:
@@ -83,8 +83,7 @@ def run(data_path="data/raw/student-por.csv", outdir="artifacts", ablation=False
         mode_settings=settings if ablation else [s for s in settings if s[0]==selected[mode]]
         for arch,widths,drop in mode_settings:
             model=build_multitask(xfit.shape[1],widths,drop)
-            hist=fit_multitask(model,xfit,yfit,_class(yfit),validation_split=0,epochs=200,batch_size=16,
-                verbose=0) if False else model.fit(xfit,{"grade_scaled":yfit/20.,"category":_class(yfit)},
+            hist=model.fit(xfit,{"grade_scaled":yfit/20.,"category":_class(yfit)},
                 validation_data=(xval,{"grade_scaled":yval/20.,"category":_class(yval)}),epochs=200,batch_size=16,verbose=0,
                 callbacks=[tf.keras.callbacks.EarlyStopping(monitor="val_loss",patience=20,restore_best_weights=True),
                     tf.keras.callbacks.ReduceLROnPlateau(monitor="val_loss",factor=.5,patience=8,min_lr=1e-5)])

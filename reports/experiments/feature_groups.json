@@ -1,0 +1,842 @@
+{
+  "full_academic_regression": {
+    "features": [
+      "G1",
+      "G2",
+      "studytime",
+      "failures",
+      "absences",
+      "schoolsup",
+      "paid",
+      "higher"
+    ],
+    "metrics": {
+      "mae": 0.7788513943623245,
+      "rmse": 1.1906112432873919,
+      "r2": 0.8847460707127119,
+      "cv_mean": 0.8720681433397889,
+      "cv_std": 0.10343616530170865
+    }
+  },
+  "full_academic_classification": {
+    "features": [
+      "G1",
+      "G2",
+      "studytime",
+      "failures",
+      "absences",
+      "schoolsup",
+      "paid",
+      "higher"
+    ],
+    "metrics": {
+      "accuracy": 0.8538461538461538,
+      "precision_macro": 0.8407932223721698,
+      "recall_macro": 0.8316781028048634,
+      "macro_f1": 0.836052836052836,
+      "balanced_accuracy": 0.8316781028048634,
+      "confusion_matrix": [
+        [
+          15,
+          5,
+          0
+        ],
+        [
+          4,
+          62,
+          5
+        ],
+        [
+          0,
+          5,
+          34
+        ]
+      ],
+      "per_class": {
+        "0": {
+          "precision": 0.7894736842105263,
+          "recall": 0.75,
+          "f1-score": 0.7692307692307693,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 0.8611111111111112,
+          "recall": 0.8732394366197183,
+          "f1-score": 0.8671328671328671,
+          "support": 71.0
+        },
+        "2": {
+          "precision": 0.8717948717948718,
+          "recall": 0.8717948717948718,
+          "f1-score": 0.8717948717948718,
+          "support": 39.0
+        },
+        "accuracy": 0.8538461538461538,
+        "macro avg": {
+          "precision": 0.8407932223721698,
+          "recall": 0.8316781028048634,
+          "f1-score": 0.836052836052836,
+          "support": 130.0
+        },
+        "weighted avg": {
+          "precision": 0.8532950967161493,
+          "recall": 0.8538461538461538,
+          "f1-score": 0.8534696073157612,
+          "support": 130.0
+        }
+      },
+      "cv_mean": 0.8155778204333343,
+      "cv_std": 0.03423474027228137
+    }
+  },
+  "full_behavioural_regression": {
+    "features": [
+      "famsup",
+      "activities",
+      "romantic",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health"
+    ],
+    "metrics": {
+      "mae": 2.579889142289962,
+      "rmse": 3.4937999301957317,
+      "r2": 0.0075426662523654375,
+      "cv_mean": 2.4215610558455354,
+      "cv_std": 0.08089425433101777
+    }
+  },
+  "full_behavioural_classification": {
+    "features": [
+      "famsup",
+      "activities",
+      "romantic",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health"
+    ],
+    "metrics": {
+      "accuracy": 0.4230769230769231,
+      "precision_macro": 0.3253267973856209,
+      "recall_macro": 0.32453352594197665,
+      "macro_f1": 0.3233183514640468,
+      "balanced_accuracy": 0.32453352594197665,
+      "confusion_matrix": [
+        [
+          2,
+          16,
+          2
+        ],
+        [
+          9,
+          42,
+          20
+        ],
+        [
+          6,
+          22,
+          11
+        ]
+      ],
+      "per_class": {
+        "0": {
+          "precision": 0.11764705882352941,
+          "recall": 0.1,
+          "f1-score": 0.10810810810810811,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 0.525,
+          "recall": 0.5915492957746479,
+          "f1-score": 0.5562913907284768,
+          "support": 71.0
+        },
+        "2": {
+          "precision": 0.3333333333333333,
+          "recall": 0.28205128205128205,
+          "f1-score": 0.3055555555555556,
+          "support": 39.0
+        },
+        "accuracy": 0.4230769230769231,
+        "macro avg": {
+          "precision": 0.3253267973856209,
+          "recall": 0.32453352594197665,
+          "f1-score": 0.3233183514640468,
+          "support": 130.0
+        },
+        "weighted avg": {
+          "precision": 0.4048303167420814,
+          "recall": 0.4230769230769231,
+          "f1-score": 0.41211936592731296,
+          "support": 130.0
+        }
+      },
+      "cv_mean": 0.42086629584088603,
+      "cv_std": 0.04468857827546043
+    }
+  },
+  "full_context_regression": {
+    "features": [
+      "school",
+      "sex",
+      "age",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Medu",
+      "Fedu",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "traveltime",
+      "nursery",
+      "internet"
+    ],
+    "metrics": {
+      "mae": 2.521970004995006,
+      "rmse": 3.6037096928720143,
+      "r2": -0.055881978271168364,
+      "cv_mean": 2.171995944695215,
+      "cv_std": 0.10617631331665546
+    }
+  },
+  "full_context_classification": {
+    "features": [
+      "school",
+      "sex",
+      "age",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Medu",
+      "Fedu",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "traveltime",
+      "nursery",
+      "internet"
+    ],
+    "metrics": {
+      "accuracy": 0.47692307692307695,
+      "precision_macro": 0.36221552878179386,
+      "recall_macro": 0.3612495485734922,
+      "macro_f1": 0.35856350222547406,
+      "balanced_accuracy": 0.3612495485734922,
+      "confusion_matrix": [
+        [
+          2,
+          10,
+          8
+        ],
+        [
+          11,
+          48,
+          12
+        ],
+        [
+          2,
+          25,
+          12
+        ]
+      ],
+      "per_class": {
+        "0": {
+          "precision": 0.13333333333333333,
+          "recall": 0.1,
+          "f1-score": 0.11428571428571428,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 0.5783132530120482,
+          "recall": 0.676056338028169,
+          "f1-score": 0.6233766233766234,
+          "support": 71.0
+        },
+        "2": {
+          "precision": 0.375,
+          "recall": 0.3076923076923077,
+          "f1-score": 0.3380281690140845,
+          "support": 39.0
+        },
+        "accuracy": 0.47692307692307695,
+        "macro avg": {
+          "precision": 0.36221552878179386,
+          "recall": 0.3612495485734922,
+          "f1-score": 0.35856350222547406,
+          "support": 130.0
+        },
+        "weighted avg": {
+          "precision": 0.448860827927093,
+          "recall": 0.47692307692307695,
+          "f1-score": 0.4594504087461834,
+          "support": 130.0
+        }
+      },
+      "cv_mean": 0.5039592181770788,
+      "cv_std": 0.082835079565114
+    }
+  },
+  "full_combined_regression": {
+    "features": [
+      "school",
+      "sex",
+      "age",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Medu",
+      "Fedu",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "traveltime",
+      "studytime",
+      "failures",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "nursery",
+      "higher",
+      "internet",
+      "romantic",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health",
+      "absences",
+      "G1",
+      "G2"
+    ],
+    "metrics": {
+      "mae": 0.7691562520812522,
+      "rmse": 1.153562203274609,
+      "r2": 0.8918073352721942,
+      "cv_mean": 0.8383523855534663,
+      "cv_std": 0.09535257768440249
+    }
+  },
+  "full_combined_classification": {
+    "features": [
+      "school",
+      "sex",
+      "age",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Medu",
+      "Fedu",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "traveltime",
+      "studytime",
+      "failures",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "nursery",
+      "higher",
+      "internet",
+      "romantic",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health",
+      "absences",
+      "G1",
+      "G2"
+    ],
+    "metrics": {
+      "accuracy": 0.8846153846153846,
+      "precision_macro": 0.8792988034474103,
+      "recall_macro": 0.8423377874082099,
+      "macro_f1": 0.8585895240030578,
+      "balanced_accuracy": 0.8423377874082099,
+      "confusion_matrix": [
+        [
+          14,
+          6,
+          0
+        ],
+        [
+          3,
+          66,
+          2
+        ],
+        [
+          0,
+          4,
+          35
+        ]
+      ],
+      "per_class": {
+        "0": {
+          "precision": 0.8235294117647058,
+          "recall": 0.7,
+          "f1-score": 0.7567567567567568,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 0.868421052631579,
+          "recall": 0.9295774647887324,
+          "f1-score": 0.8979591836734694,
+          "support": 71.0
+        },
+        "2": {
+          "precision": 0.9459459459459459,
+          "recall": 0.8974358974358975,
+          "f1-score": 0.9210526315789473,
+          "support": 39.0
+        },
+        "accuracy": 0.8846153846153846,
+        "macro avg": {
+          "precision": 0.8792988034474103,
+          "recall": 0.8423377874082099,
+          "f1-score": 0.8585895240030578,
+          "support": 130.0
+        },
+        "weighted avg": {
+          "precision": 0.8847721143386779,
+          "recall": 0.8846153846153846,
+          "f1-score": 0.8831637677502339,
+          "support": 130.0
+        }
+      },
+      "cv_mean": 0.8141437626121709,
+      "cv_std": 0.028034676355780556
+    }
+  },
+  "early_academic_regression": {
+    "features": [
+      "studytime",
+      "failures",
+      "absences",
+      "schoolsup",
+      "paid",
+      "higher"
+    ],
+    "metrics": {
+      "mae": 2.3058804943456255,
+      "rmse": 3.182548235972347,
+      "r2": 0.1764958898512805,
+      "cv_mean": 2.0712856674801534,
+      "cv_std": 0.10617758858941
+    }
+  },
+  "early_academic_classification": {
+    "features": [
+      "studytime",
+      "failures",
+      "absences",
+      "schoolsup",
+      "paid",
+      "higher"
+    ],
+    "metrics": {
+      "accuracy": 0.5307692307692308,
+      "precision_macro": 0.5040792540792541,
+      "recall_macro": 0.5352834958468762,
+      "macro_f1": 0.49767237593324554,
+      "balanced_accuracy": 0.5352834958468762,
+      "confusion_matrix": [
+        [
+          8,
+          7,
+          5
+        ],
+        [
+          15,
+          31,
+          25
+        ],
+        [
+          3,
+          6,
+          30
+        ]
+      ],
+      "per_class": {
+        "0": {
+          "precision": 0.3076923076923077,
+          "recall": 0.4,
+          "f1-score": 0.34782608695652173,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 0.7045454545454546,
+          "recall": 0.43661971830985913,
+          "f1-score": 0.5391304347826087,
+          "support": 71.0
+        },
+        "2": {
+          "precision": 0.5,
+          "recall": 0.7692307692307693,
+          "f1-score": 0.6060606060606061,
+          "support": 39.0
+        },
+        "accuracy": 0.5307692307692308,
+        "macro avg": {
+          "precision": 0.5040792540792541,
+          "recall": 0.5352834958468762,
+          "f1-score": 0.49767237593324554,
+          "support": 130.0
+        },
+        "weighted avg": {
+          "precision": 0.5821274878967186,
+          "recall": 0.5307692307692308,
+          "f1-score": 0.5297780480389176,
+          "support": 130.0
+        }
+      },
+      "cv_mean": 0.5195615600661342,
+      "cv_std": 0.028941333122730825
+    }
+  },
+  "early_behavioural_regression": {
+    "features": [
+      "famsup",
+      "activities",
+      "romantic",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health"
+    ],
+    "metrics": {
+      "mae": 2.5798891422899626,
+      "rmse": 3.4937999301957317,
+      "r2": 0.0075426662523654375,
+      "cv_mean": 2.4215610558455354,
+      "cv_std": 0.08089425433101777
+    }
+  },
+  "early_behavioural_classification": {
+    "features": [
+      "famsup",
+      "activities",
+      "romantic",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health"
+    ],
+    "metrics": {
+      "accuracy": 0.4230769230769231,
+      "precision_macro": 0.3253267973856209,
+      "recall_macro": 0.32453352594197665,
+      "macro_f1": 0.3233183514640468,
+      "balanced_accuracy": 0.32453352594197665,
+      "confusion_matrix": [
+        [
+          2,
+          16,
+          2
+        ],
+        [
+          9,
+          42,
+          20
+        ],
+        [
+          6,
+          22,
+          11
+        ]
+      ],
+      "per_class": {
+        "0": {
+          "precision": 0.11764705882352941,
+          "recall": 0.1,
+          "f1-score": 0.10810810810810811,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 0.525,
+          "recall": 0.5915492957746479,
+          "f1-score": 0.5562913907284768,
+          "support": 71.0
+        },
+        "2": {
+          "precision": 0.3333333333333333,
+          "recall": 0.28205128205128205,
+          "f1-score": 0.3055555555555556,
+          "support": 39.0
+        },
+        "accuracy": 0.4230769230769231,
+        "macro avg": {
+          "precision": 0.3253267973856209,
+          "recall": 0.32453352594197665,
+          "f1-score": 0.3233183514640468,
+          "support": 130.0
+        },
+        "weighted avg": {
+          "precision": 0.4048303167420814,
+          "recall": 0.4230769230769231,
+          "f1-score": 0.41211936592731296,
+          "support": 130.0
+        }
+      },
+      "cv_mean": 0.42086629584088603,
+      "cv_std": 0.04468857827546043
+    }
+  },
+  "early_context_regression": {
+    "features": [
+      "school",
+      "sex",
+      "age",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Medu",
+      "Fedu",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "traveltime",
+      "nursery",
+      "internet"
+    ],
+    "metrics": {
+      "mae": 2.521970004995006,
+      "rmse": 3.6037096928720143,
+      "r2": -0.055881978271168364,
+      "cv_mean": 2.171995944695215,
+      "cv_std": 0.1061763133166556
+    }
+  },
+  "early_context_classification": {
+    "features": [
+      "school",
+      "sex",
+      "age",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Medu",
+      "Fedu",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "traveltime",
+      "nursery",
+      "internet"
+    ],
+    "metrics": {
+      "accuracy": 0.47692307692307695,
+      "precision_macro": 0.36221552878179386,
+      "recall_macro": 0.3612495485734922,
+      "macro_f1": 0.35856350222547406,
+      "balanced_accuracy": 0.3612495485734922,
+      "confusion_matrix": [
+        [
+          2,
+          10,
+          8
+        ],
+        [
+          11,
+          48,
+          12
+        ],
+        [
+          2,
+          25,
+          12
+        ]
+      ],
+      "per_class": {
+        "0": {
+          "precision": 0.13333333333333333,
+          "recall": 0.1,
+          "f1-score": 0.11428571428571428,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 0.5783132530120482,
+          "recall": 0.676056338028169,
+          "f1-score": 0.6233766233766234,
+          "support": 71.0
+        },
+        "2": {
+          "precision": 0.375,
+          "recall": 0.3076923076923077,
+          "f1-score": 0.3380281690140845,
+          "support": 39.0
+        },
+        "accuracy": 0.47692307692307695,
+        "macro avg": {
+          "precision": 0.36221552878179386,
+          "recall": 0.3612495485734922,
+          "f1-score": 0.35856350222547406,
+          "support": 130.0
+        },
+        "weighted avg": {
+          "precision": 0.448860827927093,
+          "recall": 0.47692307692307695,
+          "f1-score": 0.4594504087461834,
+          "support": 130.0
+        }
+      },
+      "cv_mean": 0.5039592181770788,
+      "cv_std": 0.082835079565114
+    }
+  },
+  "early_combined_regression": {
+    "features": [
+      "school",
+      "sex",
+      "age",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Medu",
+      "Fedu",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "traveltime",
+      "studytime",
+      "failures",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "nursery",
+      "higher",
+      "internet",
+      "romantic",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health",
+      "absences"
+    ],
+    "metrics": {
+      "mae": 2.2726018488455986,
+      "rmse": 3.3283454877890595,
+      "r2": 0.09931572070215577,
+      "cv_mean": 1.8781127098582897,
+      "cv_std": 0.12504987308630466
+    }
+  },
+  "early_combined_classification": {
+    "features": [
+      "school",
+      "sex",
+      "age",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Medu",
+      "Fedu",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "traveltime",
+      "studytime",
+      "failures",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "nursery",
+      "higher",
+      "internet",
+      "romantic",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health",
+      "absences"
+    ],
+    "metrics": {
+      "accuracy": 0.5384615384615384,
+      "precision_macro": 0.47374376678174146,
+      "recall_macro": 0.4458649331888768,
+      "macro_f1": 0.45125357288689266,
+      "balanced_accuracy": 0.4458649331888768,
+      "confusion_matrix": [
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          7,
+          48,
+          16
+        ],
+        [
+          0,
+          21,
+          18
+        ]
+      ],
+      "per_class": {
+        "0": {
+          "precision": 0.36363636363636365,
+          "recall": 0.2,
+          "f1-score": 0.25806451612903225,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 0.6075949367088608,
+          "recall": 0.676056338028169,
+          "f1-score": 0.64,
+          "support": 71.0
+        },
+        "2": {
+          "precision": 0.45,
+          "recall": 0.46153846153846156,
+          "f1-score": 0.45569620253164556,
+          "support": 39.0
+        },
+        "accuracy": 0.5384615384615384,
+        "macro avg": {
+          "precision": 0.47374376678174146,
+          "recall": 0.4458649331888768,
+          "f1-score": 0.45125357288689266,
+          "support": 130.0
+        },
+        "weighted avg": {
+          "precision": 0.522784367531203,
+          "recall": 0.5384615384615384,
+          "f1-score": 0.5259495555485755,
+          "support": 130.0
+        }
+      },
+      "cv_mean": 0.562896516548357,
+      "cv_std": 0.030065270087337437
+    }
+  }
+}

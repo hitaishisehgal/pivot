@@ -1,0 +1,90 @@
+{
+  "full": [
+    {
+      "feature": "sex",
+      "group": "F",
+      "n": 69,
+      "mae": 0.8052409813415248,
+      "recall_macro": 0.9372890220130271
+    },
+    {
+      "feature": "sex",
+      "group": "M",
+      "n": 61,
+      "mae": 0.7283390993114353,
+      "recall_macro": 0.7540404040404041
+    },
+    {
+      "feature": "school",
+      "group": "GP",
+      "n": 89,
+      "mae": 0.5507950300323895,
+      "recall_macro": 0.7728723239458438
+    },
+    {
+      "feature": "school",
+      "group": "MS",
+      "n": 41,
+      "mae": 1.243159880431222,
+      "recall_macro": 0.8301994301994302
+    },
+    {
+      "feature": "address",
+      "group": "R",
+      "n": 45,
+      "mae": 1.0011772045855378,
+      "recall_macro": 0.8756172839506173
+    },
+    {
+      "feature": "address",
+      "group": "U",
+      "n": 85,
+      "mae": 0.6463216301672183,
+      "recall_macro": 0.7934995112414467
+    }
+  ],
+  "early": [
+    {
+      "feature": "sex",
+      "group": "F",
+      "n": 69,
+      "mae": 2.3243739556538476,
+      "recall_macro": 0.5109589692388151
+    },
+    {
+      "feature": "sex",
+      "group": "M",
+      "n": 61,
+      "mae": 2.2140399575379077,
+      "recall_macro": 0.37727272727272726
+    },
+    {
+      "feature": "school",
+      "group": "GP",
+      "n": 89,
+      "mae": 1.72510227475396,
+      "recall_macro": 0.3977445239644329
+    },
+    {
+      "feature": "school",
+      "group": "MS",
+      "n": 41,
+      "mae": 3.4610765340689116,
+      "recall_macro": 0.42849002849002854
+    },
+    {
+      "feature": "address",
+      "group": "R",
+      "n": 45,
+      "mae": 2.7418832451499116,
+      "recall_macro": 0.38858024691358023
+    },
+    {
+      "feature": "address",
+      "group": "U",
+      "n": 85,
+      "mae": 2.024158756684492,
+      "recall_macro": 0.4282502443792766
+    }
+  ]
+}

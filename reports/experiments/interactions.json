@@ -1,0 +1,160 @@
+{
+  "full": [
+    {
+      "features": [
+        "G1",
+        "G2"
+      ],
+      "pdp_interaction_rms": 0.17817758568062617
+    },
+    {
+      "features": [
+        "absences",
+        "G2"
+      ],
+      "pdp_interaction_rms": 0.13512555076064398
+    },
+    {
+      "features": [
+        "failures",
+        "G2"
+      ],
+      "pdp_interaction_rms": 0.1169722166639487
+    },
+    {
+      "features": [
+        "traveltime",
+        "G2"
+      ],
+      "pdp_interaction_rms": 0.06118064620041204
+    },
+    {
+      "features": [
+        "age",
+        "G2"
+      ],
+      "pdp_interaction_rms": 0.05836201754657616
+    },
+    {
+      "features": [
+        "absences",
+        "G1"
+      ],
+      "pdp_interaction_rms": 0.023343132352090144
+    },
+    {
+      "features": [
+        "failures",
+        "absences"
+      ],
+      "pdp_interaction_rms": 0.01922628080422442
+    },
+    {
+      "features": [
+        "failures",
+        "G1"
+      ],
+      "pdp_interaction_rms": 0.018704476622273678
+    },
+    {
+      "features": [
+        "studytime",
+        "G2"
+      ],
+      "pdp_interaction_rms": 0.012115034525478113
+    },
+    {
+      "features": [
+        "traveltime",
+        "G1"
+      ],
+      "pdp_interaction_rms": 0.007180785750072901
+    },
+    {
+      "features": [
+        "age",
+        "absences"
+      ],
+      "pdp_interaction_rms": 0.007030585195331123
+    },
+    {
+      "features": [
+        "age",
+        "G1"
+      ],
+      "pdp_interaction_rms": 0.006186630560955657
+    }
+  ],
+  "early": [
+    {
+      "features": [
+        "failures",
+        "absences"
+      ],
+      "pdp_interaction_rms": 0.1715142892684188
+    },
+    {
+      "features": [
+        "studytime",
+        "failures"
+      ],
+      "pdp_interaction_rms": 0.09498713394606405
+    },
+    {
+      "features": [
+        "age",
+        "studytime"
+      ],
+      "pdp_interaction_rms": 0.08039622658336781
+    },
+    {
+      "features": [
+        "age",
+        "failures"
+      ],
+      "pdp_interaction_rms": 0.07664702841448812
+    },
+    {
+      "features": [
+        "traveltime",
+        "failures"
+      ],
+      "pdp_interaction_rms": 0.021298790639744252
+    },
+    {
+      "features": [
+        "age",
+        "traveltime"
+      ],
+      "pdp_interaction_rms": 0.019339353534342064
+    },
+    {
+      "features": [
+        "studytime",
+        "absences"
+      ],
+      "pdp_interaction_rms": 0.016581370368384377
+    },
+    {
+      "features": [
+        "traveltime",
+        "studytime"
+      ],
+      "pdp_interaction_rms": 0.014845784671991822
+    },
+    {
+      "features": [
+        "age",
+        "absences"
+      ],
+      "pdp_interaction_rms": 0.013997348221752333
+    },
+    {
+      "features": [
+        "traveltime",
+        "absences"
+      ],
+      "pdp_interaction_rms": 0.0020791347280639406
+    }
+  ]
+}

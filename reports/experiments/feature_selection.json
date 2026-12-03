@@ -1,0 +1,758 @@
+{
+  "full": {
+    "regression": {
+      "mutual_information_top20": [
+        {
+          "feature": "G2",
+          "score": 1.1949762742180376
+        },
+        {
+          "feature": "G1",
+          "score": 0.7629259196935214
+        },
+        {
+          "feature": "failures",
+          "score": 0.17244169726931302
+        },
+        {
+          "feature": "school_MS",
+          "score": 0.09308710950075705
+        },
+        {
+          "feature": "Walc",
+          "score": 0.08849089625283213
+        },
+        {
+          "feature": "Medu",
+          "score": 0.08617022954418019
+        },
+        {
+          "feature": "traveltime",
+          "score": 0.08041398780721476
+        },
+        {
+          "feature": "health",
+          "score": 0.06697288537227442
+        },
+        {
+          "feature": "absences",
+          "score": 0.061364264017803816
+        },
+        {
+          "feature": "school_GP",
+          "score": 0.05582663565575352
+        },
+        {
+          "feature": "Fedu",
+          "score": 0.051476321732794705
+        },
+        {
+          "feature": "age",
+          "score": 0.050588830221262704
+        },
+        {
+          "feature": "Mjob_at_home",
+          "score": 0.04765136298118966
+        },
+        {
+          "feature": "Fjob_services",
+          "score": 0.047164476100116426
+        },
+        {
+          "feature": "higher_yes",
+          "score": 0.04500788004598011
+        },
+        {
+          "feature": "internet_no",
+          "score": 0.03903355174468692
+        },
+        {
+          "feature": "address_U",
+          "score": 0.037380828556436985
+        },
+        {
+          "feature": "freetime",
+          "score": 0.03653169380554777
+        },
+        {
+          "feature": "famsup_yes",
+          "score": 0.03620878355568635
+        },
+        {
+          "feature": "schoolsup_no",
+          "score": 0.03483234082823694
+        }
+      ],
+      "permutation_top20": [
+        {
+          "feature": "G2",
+          "score_mean": 1.9167557610791974,
+          "score_std": 0.1339216962279262
+        },
+        {
+          "feature": "G1",
+          "score_mean": 0.11008015682234429,
+          "score_std": 0.03034775140564692
+        },
+        {
+          "feature": "absences",
+          "score_mean": 0.02362701222388721,
+          "score_std": 0.006305128294561196
+        },
+        {
+          "feature": "Mjob",
+          "score_mean": 0.013093996108058548,
+          "score_std": 0.00599181827238959
+        },
+        {
+          "feature": "famrel",
+          "score_mean": 0.00865275349650354,
+          "score_std": 0.0013958384646478145
+        },
+        {
+          "feature": "Walc",
+          "score_mean": 0.008378311965811892,
+          "score_std": 0.007055192253265489
+        },
+        {
+          "feature": "studytime",
+          "score_mean": 0.0025628739316239544,
+          "score_std": 0.0012216580562242182
+        },
+        {
+          "feature": "famsize",
+          "score_mean": 0.002236967719780081,
+          "score_std": 0.003421606757947517
+        },
+        {
+          "feature": "paid",
+          "score_mean": 0.001565712759462734,
+          "score_std": 0.0005873041483930281
+        },
+        {
+          "feature": "goout",
+          "score_mean": 0.0014899458180706703,
+          "score_std": 0.004917221719376399
+        },
+        {
+          "feature": "nursery",
+          "score_mean": 0.0011801701770450812,
+          "score_std": 0.000922134011605959
+        },
+        {
+          "feature": "Pstatus",
+          "score_mean": 0.0007993112789987045,
+          "score_std": 0.0006034144731154827
+        },
+        {
+          "feature": "schoolsup",
+          "score_mean": 0.00016560592185586032,
+          "score_std": 0.0025174950911930434
+        },
+        {
+          "feature": "school",
+          "score_mean": -0.00012147245115987638,
+          "score_std": 0.002897359782561671
+        },
+        {
+          "feature": "guardian",
+          "score_mean": -0.0008594667485293916,
+          "score_std": 0.0012878562754239514
+        },
+        {
+          "feature": "health",
+          "score_mean": -0.0011597813644689703,
+          "score_std": 0.00501931166016716
+        },
+        {
+          "feature": "sex",
+          "score_mean": -0.001259098366910938,
+          "score_std": 0.002326572273210658
+        },
+        {
+          "feature": "famsup",
+          "score_mean": -0.0018130055708181158,
+          "score_std": 0.0025943602878672808
+        },
+        {
+          "feature": "Fjob",
+          "score_mean": -0.0023674832112333677,
+          "score_std": 0.00014826225432226943
+        },
+        {
+          "feature": "Fedu",
+          "score_mean": -0.002686724733599788,
+          "score_std": 0.005501555752830155
+        }
+      ],
+      "validation_rows": 104,
+      "note": "Importance ranks are development-only associations; they were not used to select features for final models."
+    },
+    "classification": {
+      "mutual_information_top20": [
+        {
+          "feature": "G2",
+          "score": 0.6154693286648121
+        },
+        {
+          "feature": "G1",
+          "score": 0.4858808603281797
+        },
+        {
+          "feature": "failures",
+          "score": 0.08938261604812059
+        },
+        {
+          "feature": "higher_no",
+          "score": 0.070872106019928
+        },
+        {
+          "feature": "internet_no",
+          "score": 0.055475343273943434
+        },
+        {
+          "feature": "reason_course",
+          "score": 0.05441633927326017
+        },
+        {
+          "feature": "Fedu",
+          "score": 0.04974822511794175
+        },
+        {
+          "feature": "Dalc",
+          "score": 0.040266196924229725
+        },
+        {
+          "feature": "age",
+          "score": 0.03790670370087268
+        },
+        {
+          "feature": "Fjob_health",
+          "score": 0.0357529253276645
+        },
+        {
+          "feature": "Walc",
+          "score": 0.03087903669626413
+        },
+        {
+          "feature": "studytime",
+          "score": 0.02542556179323241
+        },
+        {
+          "feature": "Fjob_services",
+          "score": 0.02196076710445638
+        },
+        {
+          "feature": "Mjob_at_home",
+          "score": 0.02105952741755046
+        },
+        {
+          "feature": "Mjob_health",
+          "score": 0.019360797268273888
+        },
+        {
+          "feature": "traveltime",
+          "score": 0.018015395285292612
+        },
+        {
+          "feature": "famsup_no",
+          "score": 0.01651417134380062
+        },
+        {
+          "feature": "address_R",
+          "score": 0.014446164692726304
+        },
+        {
+          "feature": "schoolsup_yes",
+          "score": 0.013189615131574461
+        },
+        {
+          "feature": "Mjob_other",
+          "score": 0.012810421548598239
+        }
+      ],
+      "permutation_top20": [
+        {
+          "feature": "G2",
+          "score_mean": 0.4660278709609348,
+          "score_std": 0.043868918450907624
+        },
+        {
+          "feature": "G1",
+          "score_mean": 0.06484627894171131,
+          "score_std": 0.02236485221626905
+        },
+        {
+          "feature": "address",
+          "score_mean": 0.028912371414618266,
+          "score_std": 0.009176057179792215
+        },
+        {
+          "feature": "health",
+          "score_mean": 0.017814549142898928,
+          "score_std": 0.007887308142053217
+        },
+        {
+          "feature": "goout",
+          "score_mean": 0.015779755736642188,
+          "score_std": 0.008505444827227726
+        },
+        {
+          "feature": "Fedu",
+          "score_mean": 0.014665846055080433,
+          "score_std": 0.0198737926625601
+        },
+        {
+          "feature": "Mjob",
+          "score_mean": 0.012615989796728821,
+          "score_std": 0.010936030779813902
+        },
+        {
+          "feature": "guardian",
+          "score_mean": 0.010674678815856643,
+          "score_std": 0.010347574849017353
+        },
+        {
+          "feature": "famrel",
+          "score_mean": 0.010604425466443069,
+          "score_std": 0.008658477136053671
+        },
+        {
+          "feature": "Fjob",
+          "score_mean": 0.008711493588982355,
+          "score_std": 0.007908058169336532
+        },
+        {
+          "feature": "age",
+          "score_mean": 0.0072738643867969795,
+          "score_std": 0.006290468359293591
+        },
+        {
+          "feature": "Walc",
+          "score_mean": 0.007147507308980483,
+          "score_std": 0.0066344914231699055
+        },
+        {
+          "feature": "sex",
+          "score_mean": 0.0054190482302491905,
+          "score_std": 0.004424634351880909
+        },
+        {
+          "feature": "Medu",
+          "score_mean": 0.0054190482302491905,
+          "score_std": 0.004424634351880909
+        },
+        {
+          "feature": "romantic",
+          "score_mean": 0.003612698820166127,
+          "score_std": 0.004424634351880909
+        },
+        {
+          "feature": "freetime",
+          "score_mean": 0.003612698820166127,
+          "score_std": 0.004424634351880909
+        },
+        {
+          "feature": "absences",
+          "score_mean": 0.002603871684237968,
+          "score_std": 0.015825449437285984
+        },
+        {
+          "feature": "studytime",
+          "score_mean": 0.0018063494100830635,
+          "score_std": 0.003612698820166127
+        },
+        {
+          "feature": "reason",
+          "score_mean": 0.0018063494100830635,
+          "score_std": 0.003612698820166127
+        },
+        {
+          "feature": "school",
+          "score_mean": 0.0018063494100830635,
+          "score_std": 0.003612698820166127
+        }
+      ],
+      "validation_rows": 104,
+      "note": "Importance ranks are development-only associations; they were not used to select features for final models."
+    }
+  },
+  "early": {
+    "regression": {
+      "mutual_information_top20": [
+        {
+          "feature": "school_MS",
+          "score": 0.1191652471500595
+        },
+        {
+          "feature": "higher_yes",
+          "score": 0.11665098282379649
+        },
+        {
+          "feature": "school_GP",
+          "score": 0.11156567359391945
+        },
+        {
+          "feature": "higher_no",
+          "score": 0.09895251901688784
+        },
+        {
+          "feature": "failures",
+          "score": 0.08805653789731815
+        },
+        {
+          "feature": "age",
+          "score": 0.08526396633042577
+        },
+        {
+          "feature": "Medu",
+          "score": 0.07873731614170465
+        },
+        {
+          "feature": "freetime",
+          "score": 0.055576988356700774
+        },
+        {
+          "feature": "reason_home",
+          "score": 0.05476886779096124
+        },
+        {
+          "feature": "absences",
+          "score": 0.04943599300908508
+        },
+        {
+          "feature": "guardian_other",
+          "score": 0.047921015258511224
+        },
+        {
+          "feature": "address_U",
+          "score": 0.04597398408089548
+        },
+        {
+          "feature": "schoolsup_no",
+          "score": 0.0438095804430092
+        },
+        {
+          "feature": "Fedu",
+          "score": 0.038634858299366304
+        },
+        {
+          "feature": "reason_reputation",
+          "score": 0.03830362132306764
+        },
+        {
+          "feature": "Fjob_at_home",
+          "score": 0.03825839349413207
+        },
+        {
+          "feature": "traveltime",
+          "score": 0.03404514338106868
+        },
+        {
+          "feature": "Fjob_services",
+          "score": 0.03356187560208568
+        },
+        {
+          "feature": "reason_course",
+          "score": 0.02283765051017328
+        },
+        {
+          "feature": "Fjob_other",
+          "score": 0.01838392598864491
+        }
+      ],
+      "permutation_top20": [
+        {
+          "feature": "failures",
+          "score_mean": 0.19681303505522255,
+          "score_std": 0.0680361919642826
+        },
+        {
+          "feature": "higher",
+          "score_mean": 0.09588695471195466,
+          "score_std": 0.029711065052873912
+        },
+        {
+          "feature": "studytime",
+          "score_mean": 0.07680514329420549,
+          "score_std": 0.03338993243624829
+        },
+        {
+          "feature": "Walc",
+          "score_mean": 0.05911119210650453,
+          "score_std": 0.014266675748750835
+        },
+        {
+          "feature": "school",
+          "score_mean": 0.052763396846209384,
+          "score_std": 0.0175378889214205
+        },
+        {
+          "feature": "Medu",
+          "score_mean": 0.037278207903207725,
+          "score_std": 0.030606797502442388
+        },
+        {
+          "feature": "Mjob",
+          "score_mean": 0.03330061726467979,
+          "score_std": 0.01187596454377563
+        },
+        {
+          "feature": "sex",
+          "score_mean": 0.022164748445998184,
+          "score_std": 0.011400817088394287
+        },
+        {
+          "feature": "age",
+          "score_mean": 0.020578890727328235,
+          "score_std": 0.017752069684449007
+        },
+        {
+          "feature": "address",
+          "score_mean": 0.0201954068500942,
+          "score_std": 0.012466544005726318
+        },
+        {
+          "feature": "goout",
+          "score_mean": 0.01495291167166175,
+          "score_std": 0.013360682386972139
+        },
+        {
+          "feature": "famrel",
+          "score_mean": 0.012079055839993424,
+          "score_std": 0.004997440701219484
+        },
+        {
+          "feature": "nursery",
+          "score_mean": 0.011573637993950303,
+          "score_std": 0.003446789931159849
+        },
+        {
+          "feature": "reason",
+          "score_mean": 0.010942505237817502,
+          "score_std": 0.004912201906936649
+        },
+        {
+          "feature": "schoolsup",
+          "score_mean": 0.007957602813852781,
+          "score_std": 0.009244177370079732
+        },
+        {
+          "feature": "activities",
+          "score_mean": 0.006989627906815299,
+          "score_std": 0.004650796443520813
+        },
+        {
+          "feature": "health",
+          "score_mean": 0.0058241059287933,
+          "score_std": 0.014114070625757463
+        },
+        {
+          "feature": "famsize",
+          "score_mean": 0.005115769993894981,
+          "score_std": 0.0023779313281333723
+        },
+        {
+          "feature": "traveltime",
+          "score_mean": 0.004652015866078152,
+          "score_std": 0.0037762420943887993
+        },
+        {
+          "feature": "Fedu",
+          "score_mean": 0.0027776969558217512,
+          "score_std": 0.01140932226054196
+        }
+      ],
+      "validation_rows": 104,
+      "note": "Importance ranks are development-only associations; they were not used to select features for final models."
+    },
+    "classification": {
+      "mutual_information_top20": [
+        {
+          "feature": "failures",
+          "score": 0.1418983872286117
+        },
+        {
+          "feature": "higher_no",
+          "score": 0.11539253137821426
+        },
+        {
+          "feature": "higher_yes",
+          "score": 0.07947811644080471
+        },
+        {
+          "feature": "age",
+          "score": 0.07625203418036919
+        },
+        {
+          "feature": "Mjob_services",
+          "score": 0.07439070980224738
+        },
+        {
+          "feature": "schoolsup_no",
+          "score": 0.05628125896599512
+        },
+        {
+          "feature": "Medu",
+          "score": 0.05053336549979304
+        },
+        {
+          "feature": "reason_home",
+          "score": 0.04676225609476825
+        },
+        {
+          "feature": "schoolsup_yes",
+          "score": 0.03806424225023841
+        },
+        {
+          "feature": "school_GP",
+          "score": 0.03684370884970356
+        },
+        {
+          "feature": "Mjob_at_home",
+          "score": 0.03652858792797664
+        },
+        {
+          "feature": "sex_M",
+          "score": 0.03368983458283381
+        },
+        {
+          "feature": "Walc",
+          "score": 0.032272994736232574
+        },
+        {
+          "feature": "Fjob_at_home",
+          "score": 0.032200414424293555
+        },
+        {
+          "feature": "nursery_no",
+          "score": 0.03188572938556922
+        },
+        {
+          "feature": "reason_course",
+          "score": 0.028256989288096612
+        },
+        {
+          "feature": "traveltime",
+          "score": 0.02748989806718649
+        },
+        {
+          "feature": "famrel",
+          "score": 0.027335924470927697
+        },
+        {
+          "feature": "goout",
+          "score": 0.024359114280832816
+        },
+        {
+          "feature": "address_R",
+          "score": 0.02378098528063677
+        }
+      ],
+      "permutation_top20": [
+        {
+          "feature": "higher",
+          "score_mean": 0.04318634075094393,
+          "score_std": 0.012715185301684917
+        },
+        {
+          "feature": "failures",
+          "score_mean": 0.035603214589749,
+          "score_std": 0.02638596260065794
+        },
+        {
+          "feature": "studytime",
+          "score_mean": 0.025206095107607695,
+          "score_std": 0.01477671712412735
+        },
+        {
+          "feature": "Dalc",
+          "score_mean": 0.012270621967105367,
+          "score_std": 0.011996248346847573
+        },
+        {
+          "feature": "address",
+          "score_mean": 0.009262547349811101,
+          "score_std": 0.009769965958801093
+        },
+        {
+          "feature": "famsup",
+          "score_mean": 0.006489766110817252,
+          "score_std": 0.00615774213567964
+        },
+        {
+          "feature": "famsize",
+          "score_mean": 0.005223542710639762,
+          "score_std": 0.003959552304778756
+        },
+        {
+          "feature": "reason",
+          "score_mean": 0.0007702783443047423,
+          "score_std": 0.018178973733272825
+        },
+        {
+          "feature": "schoolsup",
+          "score_mean": -0.0015348101483279475,
+          "score_std": 0.01740993603480373
+        },
+        {
+          "feature": "paid",
+          "score_mean": -0.002708098282415805,
+          "score_std": 0.0033167294826131283
+        },
+        {
+          "feature": "Mjob",
+          "score_mean": -0.003004172150814566,
+          "score_std": 0.014714434876457046
+        },
+        {
+          "feature": "romantic",
+          "score_mean": -0.0038484188525297115,
+          "score_std": 0.004713331252602468
+        },
+        {
+          "feature": "nursery",
+          "score_mean": -0.004607777291426607,
+          "score_std": 0.013937025422921242
+        },
+        {
+          "feature": "Fedu",
+          "score_mean": -0.005176984774203264,
+          "score_std": 0.011014118337123468
+        },
+        {
+          "feature": "absences",
+          "score_mean": -0.005701556718128132,
+          "score_std": 0.004298595692053874
+        },
+        {
+          "feature": "famrel",
+          "score_mean": -0.005988782842162366,
+          "score_std": 0.007792045094567388
+        },
+        {
+          "feature": "goout",
+          "score_mean": -0.006461801015275126,
+          "score_std": 0.008692087205452684
+        },
+        {
+          "feature": "Pstatus",
+          "score_mean": -0.006662427579388464,
+          "score_std": 0.006238319910665558
+        },
+        {
+          "feature": "freetime",
+          "score_mean": -0.0067245427414621365,
+          "score_std": 0.007571987451931697
+        },
+        {
+          "feature": "traveltime",
+          "score_mean": -0.008585687066182068,
+          "score_std": 0.016965256849010433
+        }
+      ],
+      "validation_rows": 104,
+      "note": "Importance ranks are development-only associations; they were not used to select features for final models."
+    }
+  }
+}
